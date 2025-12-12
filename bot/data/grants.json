@@ -1,0 +1,26 @@
+[
+  {
+    "id": "g1",
+    "title": "Грант на развитие IT-стартапа (Регион: Москва)",
+    "region": "Москва",
+    "sector": "IT",
+    "stage": "стартап",
+    "amount": 500000,
+    "deadline": "2025-11-30",
+    "source": "mock_budget",
+    "link": "https://example.com/grant/g1",
+    "updated_at": "2025-09-11T00:00:00+03:00"
+  },
+  {
+    "id": "g2",
+    "title": "Субсидия для сельхозпроизводителей (Регион: Рязанская область)",
+    "region": "Рязанская область",
+    "sector": "Сельское хозяйство",
+    "stage": "масштабирование",
+    "amount": 2000000,
+    "deadline": "2025-12-15",
+    "source": "mock_budget",
+    "link": "https://example.com/grant/g2",
+    "updated_at": "2025-09-12T00:00:00+03:00"
+  }
+]

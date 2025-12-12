@@ -1,0 +1,34 @@
+services:
+  bot:
+    container_name: grantkompas_bot
+    build:
+      context: ./bot
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    env_file:
+      - ./.env
+
+    volumes:
+      - ./data_bot:/app/data
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    stop_grace_period: 30s
+
+    # Healthcheck использует pgrep -f bot.py (procps установлен в образе)
+    healthcheck:
+      test: ["CMD-SHELL", "pgrep -f bot.py >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1

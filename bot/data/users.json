@@ -1,0 +1,58 @@
+{
+  "1369155956": {
+    "id": 1369155956,
+    "first_name": "marat",
+    "username": "tunbashhh",
+    "created_at": "2025-10-17T00:25:02.174462+03:00",
+    "profile": {
+      "region": "маме привет",
+      "sector": "ничегонеделание",
+      "stage": "20:31"
+    },
+    "subscriptions": {
+      "grants": true
+    }
+  },
+  "1038211683": {
+    "id": 1038211683,
+    "first_name": "Тимур",
+    "username": "gazizti",
+    "created_at": "2025-10-18T13:59:08.070936+03:00",
+    "profile": {
+      "region": "Уфа",
+      "sector": "/set_region",
+      "stage": "/set_region"
+    },
+    "subscriptions": {
+      "grants": true
+    }
+  },
+  "665377462": {
+    "id": 665377462,
+    "first_name": "Palma",
+    "username": "Palmamla",
+    "created_at": "2025-10-18T14:01:48.122661+03:00",
+    "profile": {
+      "region": "",
+      "sector": "",
+      "stage": ""
+    },
+    "subscriptions": {
+      "grants": true
+    }
+  },
+  "5179254216": {
+    "id": 5179254216,
+    "first_name": "Timur",
+    "username": null,
+    "created_at": "2025-10-18T14:02:20.500098+03:00",
+    "profile": {
+      "region": "/grants",
+      "sector": "",
+      "stage": ""
+    },
+    "subscriptions": {
+      "grants": true
+    }
+  }
+}
